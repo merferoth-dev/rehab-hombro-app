@@ -13,10 +13,8 @@ interface MultiTimerStepProps {
 }
 
 export default function MultiTimerStep({ subTimers, onComplete }: MultiTimerStepProps) {
-  const { soundEnabled, vibrationEnabled } = useAppStore((s) => ({
-    soundEnabled: s.settings.soundEnabled,
-    vibrationEnabled: s.settings.vibrationEnabled
-  }));
+const soundEnabled = useAppStore((s) => s.settings.soundEnabled);
+const vibrationEnabled = useAppStore((s) => s.settings.vibrationEnabled);
   const [activeIndex, setActiveIndex] = useState(0);
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
   const [running, setRunning] = useState(false);

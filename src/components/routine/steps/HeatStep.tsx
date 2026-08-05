@@ -14,10 +14,8 @@ interface HeatStepProps {
 }
 
 export default function HeatStep({ exercise, durationSeconds, onComplete }: HeatStepProps) {
-  const { soundEnabled, vibrationEnabled } = useAppStore((s) => ({
-    soundEnabled: s.settings.soundEnabled,
-    vibrationEnabled: s.settings.vibrationEnabled
-  }));
+const soundEnabled = useAppStore((s) => s.settings.soundEnabled);
+const vibrationEnabled = useAppStore((s) => s.settings.vibrationEnabled);
   const [done, setDone] = useState(false);
   const [started, setStarted] = useState(false);
 

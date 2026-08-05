@@ -28,10 +28,8 @@ export default function RepsHoldStep({
   onChangeReps,
   onComplete
 }: RepsHoldStepProps) {
-  const { soundEnabled, vibrationEnabled } = useAppStore((s) => ({
-    soundEnabled: s.settings.soundEnabled,
-    vibrationEnabled: s.settings.vibrationEnabled
-  }));
+const soundEnabled = useAppStore((s) => s.settings.soundEnabled);
+const vibrationEnabled = useAppStore((s) => s.settings.vibrationEnabled);
   const [phase, setPhase] = useState<Phase>(repsOptions ? 'choose-reps' : 'ready');
   const [currentRep, setCurrentRep] = useState(1);
   const [secondsSpent, setSecondsSpent] = useState(0);
