@@ -14,10 +14,8 @@ interface RestScreenProps {
 }
 
 export default function RestScreen({ defaultSeconds, options, onDone }: RestScreenProps) {
-  const { soundEnabled, vibrationEnabled } = useAppStore((s) => ({
-    soundEnabled: s.settings.soundEnabled,
-    vibrationEnabled: s.settings.vibrationEnabled
-  }));
+const soundEnabled = useAppStore((s) => s.settings.soundEnabled);
+const vibrationEnabled = useAppStore((s) => s.settings.vibrationEnabled);
   const [duration, setDuration] = useState(defaultSeconds);
   const [started, setStarted] = useState(false);
 
