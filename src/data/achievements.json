@@ -1,0 +1,9 @@
+[
+  { "id": "first-day", "title": "Primer día", "description": "Completaste tu primera rutina.", "icon": "Sparkles", "goal": 1, "metric": "totalSessions" },
+  { "id": "streak-3", "title": "3 días seguidos", "description": "Racha de 3 días consecutivos.", "icon": "Flame", "goal": 3, "metric": "streak" },
+  { "id": "streak-7", "title": "7 días seguidos", "description": "Una semana completa sin fallar.", "icon": "Flame", "goal": 7, "metric": "streak" },
+  { "id": "streak-15", "title": "15 días", "description": "Racha de 15 días consecutivos.", "icon": "Flame", "goal": 15, "metric": "streak" },
+  { "id": "streak-30", "title": "30 días", "description": "Un mes entero de constancia.", "icon": "Trophy", "goal": 30, "metric": "streak" },
+  { "id": "exercises-100", "title": "100 ejercicios", "description": "Has realizado 100 ejercicios en total.", "icon": "Dumbbell", "goal": 100, "metric": "totalExercises" },
+  { "id": "exercises-500", "title": "500 ejercicios", "description": "Has realizado 500 ejercicios en total.", "icon": "Medal", "goal": 500, "metric": "totalExercises" }
+]

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "name": "Rutina de rehabilitación de hombro",
+  "restSecondsOptions": [30, 60, 90],
+  "defaultRestSeconds": 60,
+  "exercises": [
+    {
+      "id": "heat",
+      "order": 0,
+      "name": "Aplicar calor",
+      "kind": "heat",
+      "description": "Aplica calor sobre el hombro antes de empezar para preparar el tejido y reducir la rigidez.",
+      "instructions": [
+        "Coloca una compresa o almohadilla térmica sobre el hombro.",
+        "Mantente relajado y respira con calma.",
+        "El calor debe sentirse agradable, nunca doloroso."
+      ],
+      "illustration": "heat",
+      "durationSeconds": 720
+    },
+    {
+      "id": "pendulum",
+      "order": 1,
+      "name": "Péndulo (Codman)",
+      "kind": "multi-timer",
+      "description": "Inclina el cuerpo hacia delante apoyándote en una mesa, deja el brazo colgando y completamente relajado.",
+      "instructions": [
+        "Inclina el cuerpo hacia delante.",
+        "Deja el brazo relajado, sin tensión.",
+        "Realiza pequeños círculos.",
+        "Balanceos hacia delante y atrás.",
+        "Balanceos laterales (izquierda / derecha).",
+        "Movimiento libre y suave para terminar."
+      ],
+      "illustration": "pendulum",
+      "subTimers": [
+        { "id": "circles", "label": "Círculos", "seconds": 60 },
+        { "id": "front-back", "label": "Delante / Atrás", "seconds": 60 },
+        { "id": "left-right", "label": "Izquierda / Derecha", "seconds": 60 },
+        { "id": "free", "label": "Libre", "seconds": 60 }
+      ]
+    },
+    {
+      "id": "wall-slides",
+      "order": 2,
+      "name": "Deslizamientos en la pared",
+      "kind": "reps-hold",
+      "description": "De pie frente a la pared, desliza los brazos hacia arriba lentamente, mantén y baja con control.",
+      "instructions": [
+        "Colócate de frente a la pared, antebrazos apoyados.",
+        "Sube lentamente deslizando los brazos.",
+        "Mantén la posición arriba 15 segundos.",
+        "Baja con control."
+      ],
+      "illustration": "wall-slides",
+      "reps": 10,
+      "holdSeconds": 15,
+      "prepSeconds": 5
+    },
+    {
+      "id": "external-rotation-stick",
+      "order": 3,
+      "name": "Rotación externa con palo",
+      "kind": "reps-hold-choice",
+      "description": "Sujeta un palo o toalla enrollada con ambas manos y rota el antebrazo hacia fuera con ayuda del brazo sano.",
+      "instructions": [
+        "Codos pegados al cuerpo, formando 90°.",
+        "Sujeta el palo con ambas manos.",
+        "Empuja con el brazo sano para rotar el brazo afectado hacia fuera.",
+        "Mantén la posición sin forzar el dolor."
+      ],
+      "illustration": "external-rotation",
+      "repsOptions": [5, 10],
+      "reps": 5,
+      "holdSeconds": 25,
+      "prepSeconds": 5
+    },
+    {
+      "id": "towel-behind-back",
+      "order": 4,
+      "name": "Toalla detrás de la espalda",
+      "kind": "reps-hold",
+      "description": "Sujeta una toalla con ambas manos por detrás de la espalda y tira suavemente para ganar rotación interna.",
+      "instructions": [
+        "Sujeta la toalla con la mano del brazo afectado por detrás de la espalda.",
+        "Con la otra mano, tira suavemente hacia arriba.",
+        "Mantén una tensión suave, sin dolor agudo.",
+        "Suelta con control."
+      ],
+      "illustration": "towel",
+      "reps": 5,
+      "holdSeconds": 20,
+      "prepSeconds": 5
+    },
+    {
+      "id": "cross-body-stretch",
+      "order": 5,
+      "name": "Estiramiento cruzado",
+      "kind": "reps-hold",
+      "description": "Lleva el brazo afectado cruzado por delante del pecho, ayudándote con el otro brazo para estirar suavemente.",
+      "instructions": [
+        "Lleva el brazo afectado cruzado sobre el pecho.",
+        "Con el otro brazo, presiona suavemente el codo hacia el cuerpo.",
+        "Mantén el estiramiento sin generar dolor agudo.",
+        "Suelta con control."
+      ],
+      "illustration": "cross-body",
+      "reps": 5,
+      "holdSeconds": 30,
+      "prepSeconds": 5
+    }
+  ]
+}

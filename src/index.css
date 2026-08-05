@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    overscroll-behavior-y: none;
+  }
+
+  ::selection {
+    background-color: theme('colors.teal.200');
+  }
+
+  input[type='checkbox'] {
+    -webkit-appearance: none;
+    appearance: none;
+    border: 2px solid theme('colors.ink.200');
+    border-radius: 6px;
+    display: inline-grid;
+    place-content: center;
+  }
+
+  .dark input[type='checkbox'] {
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+
+  input[type='checkbox']:checked {
+    background-color: theme('colors.teal.600');
+    border-color: theme('colors.teal.600');
+  }
+
+  input[type='checkbox']:checked::before {
+    content: '✓';
+    color: white;
+    font-size: 13px;
+    line-height: 1;
+  }
+
+  /* Respect reduced-motion preferences globally */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Visible keyboard focus for accessibility, without adding an outline on mouse clicks */
+:focus-visible {
+  outline: 2px solid theme('colors.teal.500');
+  outline-offset: 2px;
+}
