@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { videoMap } from "../../assets/videoMap";
 
 /**
  * Simple, soothing animated SVG illustrations representing each movement.
@@ -150,8 +151,32 @@ const map: Record<string, () => JSX.Element> = {
   'cross-body': CrossBodyIllustration
 };
 
-export default function ExerciseIllustration({ illustration }: { illustration: string }) {
+export default function ExerciseIllustration({
+  illustration,
+}: {
+  illustration: string;
+}) {
+  const video = videoMap[illustration];
+
+  if (video) {
+    return (
+      <div className="w-full max-w-[320px] mx-auto rounded-2xl overflow-hidden shadow-xl">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className="w-full h-auto"
+        >
+          <source src={video} type="video/mp4" />
+        </video>
+      </div>
+    );
+  }
+
   const Component = map[illustration] ?? PendulumIllustration;
+
   return (
     <div className="w-full aspect-square max-w-[220px] mx-auto text-teal-600 dark:text-teal-300">
       <Component />

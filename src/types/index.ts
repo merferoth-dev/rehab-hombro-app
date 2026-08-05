@@ -38,6 +38,8 @@ export interface ExerciseDef {
   repsOptions?: number[];
   /** multi-timer */
   subTimers?: SubTimer[];
+	/** optional MP4 video */
+	video?: string;
 }
 
 /** The full routine configuration, loaded from data/exercises.json (or a user-imported file). */

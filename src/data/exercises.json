@@ -16,6 +16,7 @@
         "El calor debe sentirse agradable, nunca doloroso."
       ],
       "illustration": "heat",
+"video": "heat",
       "durationSeconds": 720
     },
     {
@@ -33,6 +34,7 @@
         "Movimiento libre y suave para terminar."
       ],
       "illustration": "pendulum",
+"video": "pendulum",
       "subTimers": [
         { "id": "circles", "label": "Círculos", "seconds": 60 },
         { "id": "front-back", "label": "Delante / Atrás", "seconds": 60 },
