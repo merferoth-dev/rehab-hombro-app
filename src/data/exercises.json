@@ -55,6 +55,7 @@
         "Baja con control."
       ],
       "illustration": "wall-slides",
+"video": "wall-slides",
       "reps": 10,
       "holdSeconds": 15,
       "prepSeconds": 5
@@ -72,6 +73,7 @@
         "Mantén la posición sin forzar el dolor."
       ],
       "illustration": "external-rotation",
+"video": "external-rotation",
       "repsOptions": [5, 10],
       "reps": 5,
       "holdSeconds": 25,
@@ -90,6 +92,7 @@
         "Suelta con control."
       ],
       "illustration": "towel",
+"video": "towel",
       "reps": 5,
       "holdSeconds": 20,
       "prepSeconds": 5
@@ -107,6 +110,7 @@
         "Suelta con control."
       ],
       "illustration": "cross-body",
+"video": "cross-body",
       "reps": 5,
       "holdSeconds": 30,
       "prepSeconds": 5
